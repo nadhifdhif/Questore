@@ -1,0 +1,114 @@
+{
+ "charts": [
+  {
+   "chart_name": "Produk per Kategori",
+   "label": "Produk per Kategori"
+  }
+ ],
+ "content": "[{\"id\": \"srv00\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Ringkasan Katalog</b></span>\", \"col\": 12}}, {\"id\": \"srv01\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Produk\", \"col\": 4}}, {\"id\": \"srv02\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Produk Baru Bulan Ini\", \"col\": 4}}, {\"id\": \"srv03\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Belum Ada Spesifikasi\", \"col\": 4}}, {\"id\": \"srv04\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total FAQ\", \"col\": 4}}, {\"id\": \"srv05\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"FAQ Baru Bulan Ini\", \"col\": 4}}, {\"id\": \"srv06\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Saran Penjualan\", \"col\": 4}}, {\"id\": \"srv07\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"srv08\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Menu Cepat</b></span>\", \"col\": 12}}, {\"id\": \"srv09\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Cari FAQ\", \"col\": 4}}, {\"id\": \"srv10\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Cari Produk\", \"col\": 4}}, {\"id\": \"srv11\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Saran Penjualan\", \"col\": 4}}, {\"id\": \"srv12\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Tambah FAQ\", \"col\": 4}}, {\"id\": \"srv13\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Tambah Produk\", \"col\": 4}}, {\"id\": \"srv14\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Impor dari Excel\", \"col\": 4}}, {\"id\": \"srv15\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"srv16\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Produk per Kategori\", \"col\": 12}}, {\"id\": \"srv17\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"srv18\", \"type\": \"quick_list\", \"data\": {\"quick_list_name\": \"FAQ Terbaru\", \"col\": 6}}, {\"id\": \"srv19\", \"type\": \"quick_list\", \"data\": {\"quick_list_name\": \"Produk Terbaru\", \"col\": 6}}]",
+ "creation": "2026-12-30 14:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "home",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "Beranda Servolta",
+ "links": [],
+ "modified": "2026-12-31 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Faq App",
+ "name": "Beranda Servolta",
+ "number_cards": [
+  {
+   "label": "Total Produk",
+   "number_card_name": "Total Produk"
+  },
+  {
+   "label": "Produk Baru Bulan Ini",
+   "number_card_name": "Produk Baru Bulan Ini"
+  },
+  {
+   "label": "Belum Ada Spesifikasi",
+   "number_card_name": "Belum Ada Spesifikasi"
+  },
+  {
+   "label": "Total FAQ",
+   "number_card_name": "Total FAQ"
+  },
+  {
+   "label": "FAQ Baru Bulan Ini",
+   "number_card_name": "FAQ Baru Bulan Ini"
+  },
+  {
+   "label": "Total Saran Penjualan",
+   "number_card_name": "Total Saran Penjualan"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "FAQ",
+   "label": "FAQ Terbaru",
+   "quick_list_filter": "[]"
+  },
+  {
+   "document_type": "Produk",
+   "label": "Produk Terbaru",
+   "quick_list_filter": "[]"
+  }
+ ],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "label": "Cari FAQ",
+   "link_to": "cari-faq",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Cari Produk",
+   "link_to": "Produk",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Saran Penjualan",
+   "link_to": "Saran Penjualan",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "New",
+   "label": "Tambah FAQ",
+   "link_to": "FAQ",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "New",
+   "label": "Tambah Produk",
+   "link_to": "Produk",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "New",
+   "label": "Impor dari Excel",
+   "link_to": "Impor Excel",
+   "type": "DocType"
+  }
+ ],
+ "standard": 1,
+ "title": "Beranda Servolta",
+ "type": "Workspace"
+}

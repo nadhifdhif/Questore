@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "autoname": "IMP-.#####",
+ "creation": "2026-12-30 14:00:00.000000",
+ "docstatus": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "intro",
+  "file",
+  "update_existing",
+  "summary_section",
+  "summary",
+  "detail_section",
+  "status",
+  "total_rows",
+  "product_count",
+  "faq_count",
+  "suggestion_count",
+  "problem_count",
+  "result"
+ ],
+ "fields": [
+  {
+   "fieldname": "intro",
+   "fieldtype": "HTML",
+   "label": ""
+  },
+  {
+   "fieldname": "file",
+   "fieldtype": "Attach",
+   "label": "Berkas Excel",
+   "read_only_depends_on": "eval:doc.status==='Selesai'",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "description": "Kosong: data yang sudah ada tidak disentuh. Dicentang: jawaban FAQ dan nama produk yang berbeda diganti dengan isi berkas.",
+   "fieldname": "update_existing",
+   "fieldtype": "Check",
+   "label": "Timpa data lama yang berbeda",
+   "read_only_depends_on": "eval:doc.status==='Selesai'"
+  },
+  {
+   "depends_on": "eval:doc.result",
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Hasil Pemeriksaan"
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "HTML",
+   "label": ""
+  },
+  {
+   "fieldname": "detail_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Rincian"
+  },
+  {
+   "default": "Siap Disimpan",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "Siap Disimpan\nSelesai",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_rows",
+   "fieldtype": "Int",
+   "label": "Baris Dibaca",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "product_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Produk Baru",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "faq_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "FAQ Baru",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "suggestion_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Saran Baru",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "problem_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Bermasalah",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Long Text",
+   "label": "Hasil (JSON)",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "idx": 0,
+ "links": [],
+ "modified": "2026-12-31 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Faq App",
+ "name": "Impor Excel",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}
